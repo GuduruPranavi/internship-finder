@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Saved Internships</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<h1 class="text-3xl font-bold text-center p-6">
+Saved Internships
+</h1>
+
+<div id="savedList"
+class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-10">
+</div>
+
+<script>
+
+let saved = JSON.parse(localStorage.getItem("saved")) || []
+
+let container=document.getElementById("savedList")
+
+saved.forEach(role=>{
+
+container.innerHTML+=`
+
+<div class="bg-white p-6 shadow rounded">
+<h2 class="text-xl font-bold">${role}</h2>
+</div>
+
+`
+
+})
+
+</script>
+
+</body>
+</html>

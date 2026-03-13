@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Internship Finder</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-white shadow p-4 flex justify-between items-center">
+
+<h1 class="text-2xl font-bold text-blue-600">
+Internship Finder
+</h1>
+
+<div class="flex gap-6 items-center">
+
+<a href="index.html">Home</a>
+<a href="saved.html">Saved</a>
+
+<span id="userEmail" class="text-gray-600"></span>
+
+<button id="logoutBtn"
+onclick="logout()"
+class="bg-red-500 text-white px-3 py-1 rounded hidden">
+Logout
+</button>
+
+<a id="loginBtn"
+href="login.html"
+class="bg-blue-600 text-white px-4 py-1 rounded">
+Login
+</a>
+
+</div>
+
+</nav>
+
+
+<!-- Hero -->
+
+<section class="bg-blue-600 text-white text-center py-16">
+
+<h1 class="text-5xl font-bold mb-4">
+Find Your Dream Internship
+</h1>
+
+<p class="mb-6">
+Explore internships from top companies
+</p>
+
+<input id="search"
+placeholder="Search internships..."
+class="p-3 w-80 rounded text-black">
+
+</section>
+
+
+<!-- Categories -->
+
+<section class="p-10 text-center">
+
+<h2 class="text-3xl font-bold mb-8">
+Popular Categories
+</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+
+<div onclick="filterCategory('web')" class="category">
+💻 Web Development
+</div>
+
+<div onclick="filterCategory('data')" class="category">
+📊 Data Science
+</div>
+
+<div onclick="filterCategory('ai')" class="category">
+🤖 AI / ML
+</div>
+
+<div onclick="filterCategory('app')" class="category">
+📱 App Development
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Internship Cards -->
+
+<section class="p-10">
+
+<h2 class="text-3xl font-bold text-center mb-6">
+Latest Internships
+</h2>
+
+<div id="list"
+class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+</div>
+
+</section>
+
+
+<footer class="bg-gray-800 text-white text-center p-6">
+© 2026 Internship Finder
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
