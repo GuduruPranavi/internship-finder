@@ -1,21 +1,21 @@
-*Internship Finder
+# Internship Finder
 
 Internship Finder is a responsive web application that helps students explore internship opportunities from different companies. The project includes features such as internship search, category-based filtering, login functionality, and saved internships for a better user experience.
 
-*Features
+# Features
 - Search internships by role or company  
 - Category-based filtering  
 - Save internships feature  
 - Simple login page  
 - Responsive and user-friendly interface  
 
- *Technologies Used
+ # Technologies Used
 - HTML  
 - CSS  
 - JavaScript  
 - Tailwind CSS  
 
-*Project Structure 
+# Project Structure 
 
 internship-finder
 │
